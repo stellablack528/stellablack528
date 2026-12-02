@@ -59,15 +59,17 @@ I enjoy turning ideas into real projects, exploring how things work, and learnin
 
 ## 🌼 Featured Projects
 
-### 📖 TaleState C++
+### 📖 TaleState · 自由旅途
 
-[![TaleState C++](https://github-stats-extended.vercel.app/api/pin/?username=stellablack528&repo=talestate-cpp&bg_color=F3FAF5&title_color=356B55&text_color=496957&icon_color=78B69A&border_color=B9DDC5)](https://github.com/stellablack528/talestate-cpp)
+[![TaleState](https://github-stats-extended.vercel.app/api/pin/?username=stellablack528&repo=talestate-cpp&bg_color=F3FAF5&title_color=356B55&text_color=496957&icon_color=78B69A&border_color=B9DDC5)](https://github.com/stellablack528/talestate-cpp)
 
-A **C++20 narrative RPG engine** combining deterministic world rules with LLM-powered interactive storytelling.
+A **narrative RPG toolkit built with Python and Ren’Py**. Creators define worlds, and players explore them through natural-language actions.
 
-**Highlights:** Rule engine, state management, LLM Agents, structured actions, and Qt desktop development.
+The Python runtime manages world state, quests, NPC memory, and saves. Ren’Py handles scenes, characters, and audio. A language model generates NPC dialogue based on the outcome of each action.
 
-`C++20` `CMake` `Qt6` `JSON` `LLM Agent`
+`Python` `Ren’Py` `JSON` `LLM`
+
+The original [C++/Qt prototype](https://github.com/stellablack528/talestate-cpp/tree/main/%E6%97%A7%E5%86%85%E5%AE%B9) is archived.
 
 [Explore Project](https://github.com/stellablack528/talestate-cpp)
 
